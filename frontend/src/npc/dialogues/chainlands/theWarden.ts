@@ -1,0 +1,1 @@
+export { theWarden } from "../../batchCreateNPCs";

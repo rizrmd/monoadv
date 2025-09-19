@@ -1,0 +1,2 @@
+- do not create "card" for the ui
+- when choice contain inline word outside square bracket, it means we should print as usual without waiting the choice to be picked.

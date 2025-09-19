@@ -1,0 +1,1 @@
+export { eternalChampion } from "../../batchCreateNPCs";

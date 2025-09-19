@@ -1,0 +1,1 @@
+export { lastWitness } from "../../batchCreateNPCs";

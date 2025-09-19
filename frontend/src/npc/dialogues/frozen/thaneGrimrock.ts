@@ -1,0 +1,1 @@
+export { thaneGrimrock } from "../../batchCreateNPCs";

@@ -1,0 +1,1 @@
+export { coralSingerAvea } from "../../batchCreateNPCs";

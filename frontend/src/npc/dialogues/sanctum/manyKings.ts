@@ -1,0 +1,1 @@
+export { manyKings } from "../../batchCreateNPCs";

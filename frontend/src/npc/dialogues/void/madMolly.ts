@@ -1,0 +1,1 @@
+export { madMolly } from "../../batchCreateNPCs";

@@ -1,0 +1,1 @@
+export { bogWitch } from "../../batchCreateNPCs";

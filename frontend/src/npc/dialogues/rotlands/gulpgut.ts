@@ -1,0 +1,1 @@
+export { gulpgut } from "../../batchCreateNPCs";

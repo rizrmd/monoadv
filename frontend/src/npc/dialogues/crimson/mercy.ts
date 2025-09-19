@@ -1,0 +1,1 @@
+export { mercy } from "../../batchCreateNPCs";

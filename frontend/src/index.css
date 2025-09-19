@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Metamorphous&family=Amarante&family=Megrim&family=New+Rocker&family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&display=swap');
+@import "tailwindcss";
+
+/* Apply Crimson Text as primary font */
+body {
+  font-family: 'Crimson Text', serif;
+}
+
+/* Custom font classes */
+.font-title {
+  font-family: 'Metamorphous', serif;
+}
+
+/* Battle animations */
+@keyframes float-up {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-50px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-float-up {
+  animation: float-up 1.5s ease-out forwards;
+}
